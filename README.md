@@ -1,8 +1,7 @@
 <div align="center">
 
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
-<img src= alt="Aman Shah" />
-
+<h1>  Aman Shah </h1>
 <a href="https://aman-portfolio-drab.vercel.app">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=0EA5E9&center=true&vCenter=true&width=760&lines=Secure+by+design.+Scalable+by+default.;Laravel+%E2%80%A2+Next.js+%E2%80%A2+React+%E2%80%A2+Node.js+%E2%80%A2+AWS;OWASP-driven+Application+Security+Engineer;25%2B+projects+delivered+across+the+GCC;Building+safe+GenAI+%26+RAG+systems" alt="Typing SVG" />
 </a>
