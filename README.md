@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,40:1E3A8A,100:0EA5E9&height=220&section=header&text=Aman%20Shah&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Architect%20%E2%80%A2%20Application%20Security%20Engineer%20%E2%80%A2%20Cloud%20%26%20GenAI&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="Aman Shah" />
+<img src= alt="Aman Shah" />
 
 <a href="https://aman-portfolio-drab.vercel.app">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=0EA5E9&center=true&vCenter=true&width=760&lines=Secure+by+design.+Scalable+by+default.;Laravel+%E2%80%A2+Next.js+%E2%80%A2+React+%E2%80%A2+Node.js+%E2%80%A2+AWS;OWASP-driven+Application+Security+Engineer;25%2B+projects+delivered+across+the+GCC;Building+safe+GenAI+%26+RAG+systems" alt="Typing SVG" />
