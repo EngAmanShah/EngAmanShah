@@ -84,7 +84,8 @@ I build web and mobile products end to end: architecture, APIs, frontend, cloud 
 - Full-stack architecture with **Laravel + Next.js**
 - REST API design and third-party integrations
 - ERP, CRM, legal and real-estate platforms
-- E-commerce and payments (**Moyasar**, WooCommerce)
+- E-commerce and payments (**WooCommerce**, **Salla**, **Moyasar**)
+- **ZATCA** e-invoicing compliance for Saudi businesses
 - Booking, OTP and real-time chat systems
 - Mobile with **React Native · Flutter · Ionic**
 - Bilingual **Arabic (RTL) / English** interfaces
@@ -123,6 +124,27 @@ I build web and mobile products end to end: architecture, APIs, frontend, cloud 
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎨 Design & Digital Marketing
+- Brand identity, posters and print in **Photoshop** and **Illustrator**
+- UI/UX prototyping in **Figma**
+- Short-form video editing in **CapCut**
+- **Technical SEO**, Core Web Vitals and site performance
+- Social media, campaigns and lead generation
+
+</td>
+<td width="50%" valign="top">
+
+### 🖥️ IT Support
+- Office IT setup: hardware, networking and peripherals
+- Server, hosting, domain and business email setup
+- System troubleshooting and maintenance
+- User support for business teams
+
+</td>
+</tr>
 </table>
 
 ---
@@ -149,6 +171,23 @@ I build web and mobile products end to end: architecture, APIs, frontend, cloud 
 **Cloud, DevOps & Tooling**
 <p>
 <img src="https://skillicons.dev/icons?i=aws,docker,linux,nginx,githubactions,git,postman&theme=dark" alt="DevOps stack" />
+</p>
+
+**E-commerce, CMS & Design**
+<p>
+<img src="https://skillicons.dev/icons?i=wordpress,ps,ai,figma&theme=dark" alt="CMS and design" /><br/>
+<img src="https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white" alt="WooCommerce" />
+<img src="https://img.shields.io/badge/Salla-004D5A?style=flat-square&logo=shopify&logoColor=white" alt="Salla" />
+<img src="https://img.shields.io/badge/ZATCA_E--Invoicing-006C35?style=flat-square&logo=invoiceninja&logoColor=white" alt="ZATCA" />
+<img src="https://img.shields.io/badge/CapCut-000000?style=flat-square&logo=tiktok&logoColor=white" alt="CapCut" />
+</p>
+
+**Digital Marketing & IT**
+<p>
+<img src="https://img.shields.io/badge/Technical_SEO-4285F4?style=flat-square&logo=google&logoColor=white" alt="Technical SEO" />
+<img src="https://img.shields.io/badge/Core_Web_Vitals-34A853?style=flat-square&logo=lighthouse&logoColor=white" alt="Core Web Vitals" />
+<img src="https://img.shields.io/badge/Social_Media_Marketing-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Social Media Marketing" />
+<img src="https://img.shields.io/badge/IT_Support-0078D4?style=flat-square&logo=windows&logoColor=white" alt="IT Support" />
 </p>
 
 **Security**
@@ -211,6 +250,28 @@ mindmap
       LangChain
       Vector Databases
       GenAI Integrations
+    E-commerce & CMS
+      WordPress
+      WooCommerce
+      Salla
+      ZATCA E-Invoicing
+      Payment Gateways
+    Design & Media
+      Photoshop
+      Illustrator
+      Figma
+      CapCut
+      Branding
+    Digital Marketing
+      Technical SEO
+      Core Web Vitals
+      Social Media
+      Lead Generation
+    IT Support
+      Hardware & Networking
+      Server Setup
+      Troubleshooting
+      Email & Domains
 ```
 
 ---
