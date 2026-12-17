@@ -1,144 +1,163 @@
 <div align="center">
 
-<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
-<h1>  Aman Shah </h1>
-<a href="https://aman-portfolio-drab.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=0EA5E9&center=true&vCenter=true&width=760&lines=Secure+by+design.+Scalable+by+default.;Laravel+%E2%80%A2+Next.js+%E2%80%A2+React+%E2%80%A2+Node.js+%E2%80%A2+AWS;OWASP-driven+Application+Security+Engineer;25%2B+projects+delivered+across+the+GCC;Building+safe+GenAI+%26+RAG+systems" alt="Typing SVG" />
-</a>
+# Aman Shah
 
+### Full-Stack Architect · Application Security Engineer
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1000&color=0EA5E9&center=true&vCenter=true&width=720&lines=Secure+by+design.+Scalable+by+default.;Laravel+%E2%80%A2+Next.js+%E2%80%A2+React+%E2%80%A2+FastAPI+%E2%80%A2+AWS;OWASP-driven+AppSec+%E2%80%A2+Secure+GenAI+%26+RAG" alt="Typing SVG" />
+
+<a href="https://aman-portfolio-drab.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/engr-amanshah/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:amanshah12sweer@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://brandraize.com"><img src="https://img.shields.io/badge/BrandRaize-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="BrandRaize" /></a>
+
+<img src="https://img.shields.io/badge/📍_Jeddah,_Saudi_Arabia-006C35?style=flat-square" alt="Location" />
+<img src="https://img.shields.io/badge/Available-GCC_&_Remote-22C55E?style=flat-square" alt="Availability" />
+<img src="https://img.shields.io/badge/Languages-English_·_Arabic_(RTL)_projects-1E3A8A?style=flat-square" alt="Languages" />
+
+</div>
+
+---
+
+## About
+
+I'm a security-focused full-stack engineer based in **Jeddah**, with **5+ years** of building production platforms for businesses across **Saudi Arabia and the GCC**, and a background in offensive security.
+
+I build web and mobile products end to end: architecture, APIs, frontend, cloud deployment. Then I attack my own work before anyone else can. Every system I ship is hardened against the **OWASP Top 10**, and built with Saudi data-protection requirements (**PDPL** and **NDMO**) in mind. More and more of my work brings **secure GenAI and RAG** features into business software without leaking data.
+
+<div align="center">
+
+| 🗓️ **5+ years** | 🚀 **28 projects shipped** | 🏢 **4 sectors** | 🛡️ **OWASP-first** |
+|:---:|:---:|:---:|:---:|
+| Professional experience | Live sites & applications | E-commerce · Corporate · Real estate · Tourism | Security built in, not bolted on |
+
+</div>
+
+---
+
+## Impact Highlights
+
+| Engagement | Result |
+|---|---|
+| 🔐 **Enterprise API security audit** (Laravel + Next.js e-commerce) | Found **12 critical SQLi and XSS issues**; risk score cut from **87% → 12%** |
+| 🛡️ **Security programme at B-IT Solutions** | Overall security risk reduced by **~85%** across client portals |
+| 🤖 **AI Contract Q&A bot** (RAG) | Document review time cut by **~70%**, with prompt-injection safeguards |
+| ✈️ **Tourism platform at Next Future Tech** | Booking, payments, OTP and real-time chat in one secured platform |
+
+---
+
+## Experience
+
+| Role | Company | Period |
+|---|---|---|
+| **Full-Stack Developer** | Next Future Tech · Jeddah | Nov 2025 – Present |
+| **Full-Stack Developer & Digital Marketing** | B-IT Solutions · Riyadh | May 2025 – Nov 2025 |
+| **Web Developer & Graphic Designer** | Albayt Alatiq Real Estate · Riyadh | May 2024 – May 2025 |
+| **Graphic Designer & Web** | Tallah Gifts · Riyadh | Aug 2023 – May 2024 |
+| **Freelance Full-Stack Developer & Designer** | Self-employed · KSA / Remote | Jun 2018 – Present |
+
+<details>
+<summary><b>View role highlights</b></summary>
 <br/>
 
-<a href="https://aman-portfolio-drab.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/engr-amanshah/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:amanshah12sweer@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://www.brandraize.com"><img src="https://img.shields.io/badge/BrandRaize-Company-111827?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+**Next Future Tech**: Built a tourism platform (booking, payments, OTP, chat) and an ERP-integrated legal platform. Hardened APIs against the OWASP Top 10 and moved legacy Laravel apps into Docker containers.
 
-<br/>
+**B-IT Solutions**: Ran security audits with OWASP ZAP and Snyk. Designed RBAC and session management for client portals, and led lead-generation campaigns.
 
-<img src="https://komarev.com/ghpvc/?username=EngAmanShah&label=Profile%20Views&color=0EA5E9&style=flat-square" />
-<img src="https://img.shields.io/github/followers/EngAmanShah?label=Followers&style=flat-square&color=1E3A8A&logo=github" />
-<img src="https://img.shields.io/badge/Location-Saudi%20Arabia%20🇸🇦-006C35?style=flat-square" />
-<img src="https://img.shields.io/badge/Status-Open%20to%20Projects-22C55E?style=flat-square" />
+**Albayt Alatiq Real Estate**: Owned the company website and technical SEO, and coordinated the marketing and development teams.
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+**Tallah Gifts**: Brand identity, product and 3D design, print production, and web content.
 
-</div>
+**Freelance**: Built e-commerce stores, corporate sites and web apps for clients across KSA, plus IT setup and server support.
 
-## 🎯 Executive Summary
+</details>
 
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3500&pause=1000&color=22C55E&center=true&vCenter=true&width=650&lines=Engineering+secure+platforms+for+GCC+businesses;From+ERP+%26+e-commerce+to+payments+%26+travel+tech" />
-</div>
+---
 
-I design, build and **secure** production web platforms for businesses across **Saudi Arabia and the GCC**. My work sits where full-stack engineering meets application security, so every product I ship is fast, scalable and hardened from day one: ERP and CRM suites, e-commerce, Moyasar payment flows, flight-booking integrations and, more and more, secure GenAI/RAG systems.
-
-### 📊 Professional Metrics Dashboard
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=EngAmanShah&bg_color=0D1117&color=0EA5E9&line=22C55E&point=FFFFFF&area=true&area_color=1E3A8A&hide_border=true&custom_title=Contribution%20Activity" width="100%" />
-
-</div>
-
-```text
-Experience      ██████████████████████████████  5+ Years
-Projects        ██████████████████████████████  25+ Delivered
-Full-Stack      ████████████████████████████░░  Laravel · Next.js · React
-App Security    ███████████████████████████░░░  OWASP · Secure SDLC · API Security
-Cloud & DevOps  ████████████████████████░░░░░░  AWS · Docker · CI/CD
-GenAI & RAG     ████████████████████░░░░░░░░░░  Actively building
-Markets         ██████████████████████████████  Saudi Arabia & GCC
-```
-
-<div align="center">
-<table>
-<tr>
-<td align="center"><img src="https://img.shields.io/badge/Experience-5%2B%20Years-0EA5E9?style=for-the-badge&logo=clockify&logoColor=white" /></td>
-<td align="center"><img src="https://img.shields.io/badge/Projects-25%2B%20Delivered-22C55E?style=for-the-badge&logo=rocket&logoColor=white" /></td>
-<td align="center"><img src="https://img.shields.io/badge/Region-GCC-006C35?style=for-the-badge&logo=googlemaps&logoColor=white" /></td>
-<td align="center"><img src="https://img.shields.io/badge/Security-OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white" /></td>
-</tr>
-<tr>
-<td align="center"><img src="https://img.shields.io/badge/Backend-Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" /></td>
-<td align="center"><img src="https://img.shields.io/badge/Frontend-Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" /></td>
-<td align="center"><img src="https://img.shields.io/badge/Cloud-AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" /></td>
-<td align="center"><img src="https://img.shields.io/badge/AI-GenAI%20%2B%20RAG-8B5CF6?style=for-the-badge&logo=openai&logoColor=white" /></td>
-</tr>
-</table>
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
-
-## 🚀 Core Competencies
+## Core Competencies
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🏗️ Engineering & Architecture
-- ✅ Full-stack architecture with **Laravel + Next.js**
-- ✅ RESTful API design & third-party integrations
-- ✅ ERP, CRM & business automation platforms
-- ✅ E-commerce & payment systems (**Moyasar**)
-- ✅ Cloud-native deployments on **AWS + Docker**
-- ✅ CI/CD with **GitHub Actions**
+### 🏗️ Engineering
+- Full-stack architecture with **Laravel + Next.js**
+- REST API design and third-party integrations
+- ERP, CRM, legal and real-estate platforms
+- E-commerce and payments (**Moyasar**, WooCommerce)
+- Booking, OTP and real-time chat systems
+- Mobile with **React Native · Flutter · Ionic**
+- Bilingual **Arabic (RTL) / English** interfaces
 
 </td>
 <td width="50%" valign="top">
 
-### 🔐 Security & Quality
-- ✅ **OWASP Top 10** threat mitigation
-- ✅ Secure coding & secure code reviews
-- ✅ API security: authN/Z, rate limiting, validation
-- ✅ Application security assessments
-- ✅ DevSecOps practices in delivery pipelines
-- ✅ Secure GenAI: prompt & data-leak safeguards
+### 🔐 Security
+- **OWASP Top 10** testing and remediation
+- SAST/DAST in CI with **Snyk** and **OWASP ZAP**
+- **OAuth2 / JWT**, RBAC, secure session handling
+- CSP headers, rate limiting, input validation
+- Threat modelling and secure code review
+- Mobile hardening: SSL pinning, root detection, secure storage
+- Awareness of **PDPL** and **NDMO** compliance
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ☁️ Cloud & DevOps
+- **Docker** / docker-compose containerisation
+- CI/CD with **GitHub Actions** and GHCR
+- **AWS**: EC2, S3, RDS
+- Linux and VPS hardening
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 AI
+- **RAG** pipelines with **LangChain** and vector databases
+- **FastAPI** AI services
+- Prompt-injection and data-leakage guardrails
+- Prompt engineering for business workflows
 
 </td>
 </tr>
 </table>
 
-## 🛠️ Advanced Technology Stack
+---
 
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=F59E0B&center=true&vCenter=true&width=600&lines=The+tools+I+ship+production+systems+with" />
-</div>
+## Tech Stack
 
-#### ⚙️ Backend Excellence
+**Languages**
 <p>
-<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express&theme=dark" /><br/>
-<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/REST%20API-02569B?style=flat-square&logo=postman&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=php,python,js,ts,cs,java,cpp,dart&theme=dark" alt="Languages" />
 </p>
 
-#### 🎨 Frontend Mastery
+**Backend**
 <p>
-<img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,html,css&theme=dark" /><br/>
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=laravel,fastapi,nodejs,express,dotnet,spring,mysql,postgres,mongodb,firebase&theme=dark" alt="Backend stack" />
 </p>
 
-#### 🗄️ Database & Infrastructure
+**Frontend & Mobile**
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,firebase,aws,docker,nginx,linux&theme=dark" /><br/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
-<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=nextjs,react,vue,tailwind,flutter,androidstudio,figma&theme=dark" alt="Frontend stack" />
+<img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
+<img src="https://img.shields.io/badge/Ionic-3880FF?style=flat-square&logo=ionic&logoColor=white" alt="Ionic" />
 </p>
 
-#### 🛡️ Security & DevSecOps
+**Cloud, DevOps & Tooling**
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,postman,vscode&theme=dark" /><br/>
-<img src="https://img.shields.io/badge/OWASP-000000?style=flat-square&logo=owasp&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
-<img src="https://img.shields.io/badge/Secure%20SDLC-DC2626?style=flat-square&logo=letsencrypt&logoColor=white" />
-<img src="https://img.shields.io/badge/API%20Security-7C3AED?style=flat-square&logo=auth0&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=aws,docker,linux,nginx,githubactions,git,postman&theme=dark" alt="DevOps stack" />
+</p>
+
+**Security**
+<p>
+<img src="https://img.shields.io/badge/OWASP_ZAP-000000?style=flat-square&logo=owasp&logoColor=white" alt="OWASP ZAP" />
+<img src="https://img.shields.io/badge/Snyk-4C4A73?style=flat-square&logo=snyk&logoColor=white" alt="Snyk" />
+<img src="https://img.shields.io/badge/OAuth2_/_JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="OAuth2 / JWT" />
+<img src="https://img.shields.io/badge/Secure_SDLC-DC2626?style=flat-square&logo=letsencrypt&logoColor=white" alt="Secure SDLC" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
 </p>
 
 ### 🧠 Technology Proficiency Matrix
@@ -146,280 +165,171 @@ Markets         █████████████████████�
 ```mermaid
 mindmap
   root((Aman Shah))
+    Languages
+      PHP
+      Python
+      JavaScript
+      TypeScript
+      C# / .NET
+      Java
+      C++
+      Dart
     Backend
-      PHP / Laravel
-      Node.js
+      Laravel
+      Node.js / Express
+      ASP.NET Core
+      Spring Boot
+      FastAPI
       REST APIs
     Frontend
       Next.js
       React
-      TypeScript
+      Vue 3
       Tailwind CSS
+    Mobile
+      React Native
+      Flutter
+      Ionic
     Data
       MySQL
       PostgreSQL
+      MongoDB
       Firebase
     Cloud & DevOps
       AWS
       Docker
       GitHub Actions
+      Linux / Nginx
     Security
       OWASP Top 10
-      Secure Coding
+      SAST / DAST
+      OAuth2 / JWT
       API Security
-      Assessments
+      Secure Coding
     AI
-      GenAI Integrations
       RAG Pipelines
+      LangChain
+      Vector Databases
+      GenAI Integrations
 ```
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+---
 
-## 🏆 Specialized Expertise
+## Featured Projects
 
 <details open>
-<summary><b>💳 Payment Systems Integration</b></summary>
+<summary><b>🔐 Enterprise API Security Hardening</b> · Laravel · Next.js · OWASP ZAP · Snyk</summary>
 <br/>
 
-| Capability | Details |
+A full OWASP ZAP penetration test of a live Laravel/Next.js e-commerce stack. It found 12 critical SQLi and XSS vulnerabilities and brought the risk score down from 87% to 12%. Fixes included CSP headers, rate limiting, stricter validation and Snyk scans in CI.
+
+</details>
+
+<details open>
+<summary><b>🤖 AI Contract Q&A Bot</b> · Python · FastAPI · LangChain · Vector DB</summary>
+<br/>
+
+A RAG system: users upload contract PDFs and ask questions in plain language. It has guardrails against prompt injection and data leakage, and cut document review time by about 70%.
+
+</details>
+
+<details open>
+<summary><b>✈️ Tourism & Booking Platform</b> · Laravel · Next.js · Payments · OTP</summary>
+<br/>
+
+An end-to-end tourism platform with search, booking, integrated payments, OTP verification and real-time chat. APIs are hardened against the OWASP Top 10 and the whole platform is containerised with Docker.
+
+</details>
+
+<details open>
+<summary><b>⚖️ ERP-Integrated Legal Platform</b> · Laravel · REST APIs · RBAC</summary>
+<br/>
+
+A legal case and document management platform integrated with ERP, with role-based access control and audit trails.
+
+</details>
+
+### 🌐 Selected Live Client Work
+
+| Sector | Projects |
 |---|---|
-| **Gateways** | Moyasar and other payment gateway integrations |
-| **Flows** | Checkout, refunds, webhooks, payment status reconciliation |
-| **Security** | Server-side verification, signed webhooks, no card data stored on the app server |
-| **Markets** | Saudi Arabia & GCC e-commerce and booking platforms |
+| 🛒 **E-commerce** | [Adeena Perfume](https://adeenaperfume.com) · [KPK Collection](https://kpkcollection.com) · [Rakhys](https://rakhys.com) · [Lovnola](https://lovnola.com) · [Tallah Gift](https://tallahgift.com) |
+| 🏢 **Corporate** | [B-IT Solutions](https://b-it.co) · [Next Future Tech](https://nextfuturetech.net) · [DKR](https://dkr.sa) · [Mendar](https://mendar.sa) · [Mayasm](https://mayasm.sa) · [BrandRaize](https://brandraize.com) |
+| 🏘️ **Real Estate** | [Roaya](https://roaya.com.sa) · [Tilal Rimal](https://tilalr.com) |
+| 🍽️ **Hospitality** | [Marhaba Restaurants](https://marhabarestaurants.com) |
+| 🧩 **Web Apps** | [Salem Alkahtani](https://salemalkahtani.com) · [Happy Face](https://app.happy-face.co/en) |
 
-</details>
+<sub>Much of my work is client work under NDA. I'm happy to walk through architecture and outcomes on a call. Full portfolio: <a href="https://aman-portfolio-drab.vercel.app">aman-portfolio-drab.vercel.app</a></sub>
 
-<details open>
-<summary><b>🔐 Application Security Engineering</b></summary>
-<br/>
+---
 
-- Threat modelling and **OWASP Top 10** reviews for web apps and APIs
-- Hardened Laravel APIs: authentication, authorization, rate limiting, input validation and audit logs
-- Secure configuration of cloud resources on **AWS**
-- Security checks built into CI/CD with **GitHub Actions**
+## BrandRaize
 
-</details>
+<a href="https://brandraize.com"><b>BrandRaize</b></a> is a Jeddah-based IT and digital agency that serves businesses across Saudi Arabia in Arabic and English. It has worked with **150+ clients**, and its services align with **Saudi Vision 2030**.
 
-<details open>
-<summary><b>🏢 Enterprise & Travel Solutions</b></summary>
-<br/>
+**Services:** custom web and software · mobile apps · e-commerce · ERP solutions · UI/UX and brand identity · digital marketing and SEO · video and motion graphics
 
-- ERP & accounting platforms, real estate management, CRM and business automation
-- Flight booking and reservation integrations with travel management APIs
-- Multi-module systems designed for growth and maintainability
+---
 
-</details>
-
-### 🔄 My Secure Delivery Workflow
+## How I Deliver
 
 ```mermaid
 flowchart LR
-    A[📋 Requirements] --> B[🧩 Architecture & Threat Model]
-    B --> C[💻 Secure Development]
-    C --> D[🧪 Testing & Code Review]
-    D --> E[🛡️ Security Assessment]
-    E --> F[🚀 CI/CD Deploy on AWS]
-    F --> G[📈 Monitor & Improve]
-    G -.feedback.-> B
+    A[Requirements] --> B[Architecture & Threat Model]
+    B --> C[Secure Development]
+    C --> D[Code Review & Testing]
+    D --> E[SAST / DAST]
+    E --> F[CI/CD to AWS]
+    F --> G[Monitor & Improve]
+    G -.-> B
 
-    style A fill:#0F172A,stroke:#0EA5E9,color:#fff
     style B fill:#1E3A8A,stroke:#0EA5E9,color:#fff
-    style C fill:#1E3A8A,stroke:#0EA5E9,color:#fff
-    style D fill:#1E3A8A,stroke:#0EA5E9,color:#fff
     style E fill:#DC2626,stroke:#fff,color:#fff
     style F fill:#16A34A,stroke:#fff,color:#fff
-    style G fill:#0F172A,stroke:#0EA5E9,color:#fff
 ```
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+---
 
-## 💼 Enterprise Project Portfolio
-
-### 🏢 Enterprise & Business Applications
-
-<details>
-<summary><b>📒 ERP & Accounting Management Platform</b>: <i>End-to-end business operations</i></summary>
-<br/>
-<img src="https://skillicons.dev/icons?i=laravel,php,mysql,react,docker" />
-
-- Finance, accounting, inventory and reporting modules
-- Role-based access control and audit trails
-- REST APIs for integrations with third-party systems
-
-</details>
-
-<details>
-<summary><b>🏘️ Real Estate Management System</b>: <i>Property, tenant & contract workflows</i></summary>
-<br/>
-<img src="https://skillicons.dev/icons?i=laravel,php,mysql,nextjs,tailwind" />
-
-- Property listings, tenant management and contract lifecycle
-- Payment tracking and automated reminders
-- Admin dashboards and reports
-
-</details>
-
-<details>
-<summary><b>👥 CRM & Business Automation</b>: <i>Sales pipelines & workflow automation</i></summary>
-<br/>
-<img src="https://skillicons.dev/icons?i=laravel,nodejs,postgres,react" />
-
-- Lead and customer lifecycle management
-- Automated workflows and notifications
-- Integrations with external business tools
-
-</details>
-
-### 🛒 E-commerce & Fintech
-
-<details>
-<summary><b>🛍️ E-commerce Platforms</b>: <i>Secure checkout with Moyasar</i></summary>
-<br/>
-<img src="https://skillicons.dev/icons?i=nextjs,react,laravel,mysql,aws" />
-
-- Catalog, cart, orders and admin management
-- Moyasar payment gateway integration with webhook verification
-- Built with performance and OWASP-aligned security in mind
-
-</details>
-
-### ✈️ Travel & Tourism Technology
-
-<details>
-<summary><b>🛫 Flight Booking & Reservation Integrations</b>: <i>Travel APIs & payments</i></summary>
-<br/>
-<img src="https://skillicons.dev/icons?i=laravel,nodejs,nextjs,mysql" />
-
-- Flight search, booking and reservation flows
-- Travel management and booking API integrations
-- Integrated payment gateways for end-to-end bookings
-
-</details>
-
-### 🤖 Security & Modern Architecture
-
-<details>
-<summary><b>🧠 Secure GenAI & RAG Exploration</b>: <i>AI features without leaking data</i></summary>
-<br/>
-<img src="https://skillicons.dev/icons?i=nextjs,ts,nodejs,postgres,aws" />
-
-- Retrieval-augmented generation over business knowledge
-- Guardrails against prompt injection and data leakage
-- Cloud-native, containerised architecture
-
-</details>
-
-### 📋 Portfolio Summary
-
-<div align="center">
-
-| Category | Stack | Focus |
-|:---:|:---:|:---:|
-| 🏢 **Enterprise** | <img src="https://skillicons.dev/icons?i=laravel,mysql,react" height="28" /> | ERP · CRM · Real Estate |
-| 🛒 **E-commerce** | <img src="https://skillicons.dev/icons?i=nextjs,laravel,aws" height="28" /> | Secure checkout · Moyasar |
-| ✈️ **Travel Tech** | <img src="https://skillicons.dev/icons?i=nodejs,laravel,mysql" height="28" /> | Booking & reservation APIs |
-| 🔐 **Security** | <img src="https://skillicons.dev/icons?i=githubactions,docker,aws" height="28" /> | OWASP · API security · Assessments |
-| 🤖 **GenAI** | <img src="https://skillicons.dev/icons?i=nextjs,ts,postgres" height="28" /> | RAG · Secure AI integrations |
-
-<i>Most work is client work under NDA. I'm happy to walk through architecture and outcomes on a call.</i>
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
-
-## 📊 GitHub Analytics & Technical Metrics
+## GitHub Activity
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=EngAmanShah&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=EngAmanShah&show_icons=true&theme=default&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" alt="GitHub Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=EngAmanShah&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=EngAmanShah&show_icons=true&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" />
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=EngAmanShah&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EngAmanShah&layout=compact&theme=default&hide_border=true&langs_count=8" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EngAmanShah&layout=compact&hide_border=true&langs_count=8" alt="Top Languages" />
 </picture>
-
-<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=EngAmanShah&theme=tokyonight&hide_border=true" />
-  <img src="https://streak-stats.demolab.com?user=EngAmanShah&theme=default&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=EngAmanShah&hide_border=true" alt="GitHub Streak" />
 </picture>
-
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=EngAmanShah&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="Trophies" />
-
-<br/><br/>
-
-<img src="https://ghchart.rshah.org/0EA5E9/EngAmanShah" width="100%" alt="Contribution Chart" />
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+---
 
-## 🎓 Continuous Learning & Roadmap
+## Education
 
-```mermaid
-flowchart TD
-    A([🎯 Today: Full-Stack + AppSec]) --> B[🔐 Advanced DevSecOps]
-    A --> C[🤖 Secure GenAI & RAG]
-    A --> D[☁️ Cloud-Native on AWS]
-    B --> E([🏗️ Enterprise Security Architect])
-    C --> E
-    D --> E
+**B.Sc. Computer Science**, graduated with distinction
 
-    style A fill:#0EA5E9,stroke:#fff,color:#fff
-    style E fill:#16A34A,stroke:#fff,color:#fff
-```
+---
 
-| Focus Area | Status | Goal |
-|---|:---:|---|
-| ⚡ Scalable Next.js + Laravel apps | 🟢 Active | Production-grade performance at scale |
-| ☁️ AWS cloud-native systems | 🟢 Active | Container-first, automated deployments |
-| 🔐 Advanced AppSec & DevSecOps | 🟡 Growing | SAST/DAST in every pipeline |
-| 🤖 Secure GenAI & RAG | 🟡 Growing | Safe AI features for enterprise clients |
-| 🏗️ Enterprise architecture & system design | 🔵 Next | Lead large-scale platform design |
+## Let's Work Together
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
-
-## 🤝 Let's Build Something Secure Together
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 💡 Open To
-- 🏢 Enterprise software & SaaS platforms
-- 🔐 Application security reviews & hardening
-- 💳 Payment & booking integrations
-- 🤖 GenAI / RAG product builds
-- 🤝 Freelance, contract & full-time roles
-
-</td>
-<td width="50%" valign="top">
-
-### 📬 Reach Me
-
-| Channel | Link |
-|---|---|
-| 🌐 Portfolio | [aman-portfolio-drab.vercel.app](https://aman-portfolio-drab.vercel.app) |
-| 💼 LinkedIn | [engr-amanshah](https://www.linkedin.com/in/engr-amanshah/) |
-| 🏢 Company | [brandraize.com](https://www.brandraize.com) |
-| 📧 Email | [amanshah12sweer@gmail.com](mailto:amanshah12sweer@gmail.com) |
-
-</td>
-</tr>
-</table>
+I'm open to **enterprise and SaaS builds**, **application security reviews and hardening**, **payment and booking integrations**, and **secure GenAI/RAG products**, as freelance, contract or full-time work.
 
 <div align="center">
 
-> **"Security isn't a feature you add at the end. It's how you build from the first line."**
+<a href="https://aman-portfolio-drab.vercel.app"><img src="https://img.shields.io/badge/View_Portfolio-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="View Portfolio" /></a>
+<a href="https://www.linkedin.com/in/engr-amanshah/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:amanshah12sweer@gmail.com"><img src="https://img.shields.io/badge/Start_a_Project-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=600&lines=Thanks+for+visiting!+%E2%AD%90+Star+a+repo+if+you+like+it;Building+secure+technology.+Engineering+meaningful+solutions." />
+<br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,60:1E3A8A,100:0F172A&height=130&section=footer" width="100%" />
+> *Security isn't a feature you add at the end. It's how you build from the first line.*
 
 </div>
